@@ -1,0 +1,54 @@
+project_name: TokenVault – UUPS Upgradeable Smart Contract
+
+student_name: Gowthami Akula
+
+domain: Blockchain | Smart Contracts | Web3
+
+project_type: Upgradeable Smart Contract (UUPS Proxy)
+
+description: >
+  TokenVault is a UUPS-based upgradeable smart contract system implemented using
+  Solidity and Hardhat. The project demonstrates safe upgrade patterns from
+  TokenVaultV1 to TokenVaultV3 while preserving storage, balances, and security.
+  It includes fee-based deposits, yield generation, withdrawal delays, emergency
+  admin controls, and extensive security testing.
+
+tech_stack:
+  - Solidity 0.8.24
+  - Hardhat
+  - OpenZeppelin Upgradeable Contracts
+  - UUPS Proxy Pattern
+  - Mocha & Chai (Testing)
+  - Node.js
+
+features:
+  - Upgradeable smart contract using UUPS
+  - ETH deposit and withdrawal with fee handling
+  - Yield generation logic (APR based)
+  - Withdrawal delay mechanism
+  - Emergency withdrawal (admin only)
+  - Role-based access control
+  - Storage-safe upgrades (V1 → V2 → V3)
+
+security_measures:
+  - Initialization protection (initializer / reinitializer)
+  - Unauthorized upgrade prevention
+  - Storage layout safety checks
+  - Selector collision safety tests
+  - Admin-only emergency actions
+
+testing_coverage:
+  - Functional tests (V1, V2, V3)
+  - Upgrade safety tests
+  - Security and access control tests
+  - Storage persistence tests
+
+repository_url: https://github.com/GowthamiAkula/TokenVault-UUPS-Upgradeable-Smart-Contract
+
+deployment_network: Hardhat Local Network
+
+status: Completed
+
+notes: >
+  All sections including deployment, upgrades, security validations,
+  and documentation have been completed successfully.
